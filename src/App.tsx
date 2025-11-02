@@ -91,7 +91,6 @@ function App() {
             { kind: 'image', src: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=1200&auto=format&fit=crop' },
             { kind: 'video', src: 'https://samplelib.com/lib/preview/mp4/sample-10s.mp4', poster: 'https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?q=80&w=1200&auto=format&fit=crop' },
             { kind: 'image', src: 'https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?q=80&w=1200&auto=format&fit=crop' },
-            { kind: 'image', src: 'https://images.unsplash.com/photo-1520975603465-7c16cc9d4a3b?q=80&w=1200&auto=format&fit=crop' },
           ].map((item, i) => (
             <figure
               key={i}
